@@ -62,7 +62,7 @@ TypeScript, Spring Boot, and MongoDB Atlas.
 ### 1. Clone the Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/rambo200211/shipment-management-system.git
 cd shipment-management-system
 ```
 
